@@ -26,6 +26,6 @@
 
 The above configuration has the following effect:
 
-![Unauthorised](https://i.imgur.com/8HN17z3.png)
+![Unauthorised](https://i.imgur.com/qHnaFwj.png)
 
 ![!tps](https://i.imgur.com/wPjvnNB.png)
