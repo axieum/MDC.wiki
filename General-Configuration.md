@@ -1,5 +1,3 @@
-# [general]
-
 ```toml
 #General configuration
 [general]
