@@ -1,9 +1,9 @@
-# General
+## General
 
 * [Home](https://github.com/Axieum/MDC/wiki)
 * [Setting Up a Discord Bot](https://github.com/Axieum/MDC/wiki/Setting-Up-a-Discord-Bot)
 
-# Configuration
+## Configuration
 
 * [General](https://github.com/Axieum/MDC/wiki/General-Configuration)
 * [Presence](https://github.com/Axieum/MDC/wiki/Presence-Configuration)
