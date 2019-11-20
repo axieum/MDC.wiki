@@ -74,6 +74,7 @@ The above configuration uses two channels and has the following effect:
 **General channel:**
 
 ![general channel](https://i.imgur.com/XrjSuLF.png)
+![more general channel](https://i.imgur.com/IvGwY2A.png)
 
 **Deaths channel:**
 
