@@ -1,5 +1,3 @@
-# Setting Up a Discord Bot
-
 ## Creating a Discord Bot
 
 1. Head over to the [Discord Developer Portal](https://discordapp.com/developers)
