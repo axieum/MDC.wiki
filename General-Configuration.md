@@ -33,18 +33,4 @@
         #Discord command unauthorised message
         #Allowed Values: MENTION, COMMAND, ARGS
         unauthorised = "**{{MENTION}}**, you were unauthorised to perform this action :no_good:"
-
-        #TPS Discord command
-        [general.commands.tps]
-            #Command names/aliases to trigger on
-            aliases = ["tps", "ticks"]
-            #Is the TPS command enabled for use?
-            enabled = true
-            #Minecraft dimension IDs to report TPS status (blank for all)
-            dimensions = []
-            #Channels this command can be executed from (blank for all)
-            channels = []
-            #Permissions required to execute (blank for everyone)
-            #Allowed Values: user:ID, user:Username#Tag, role:ID, Username#Tag
-            permissions = []
 ```
