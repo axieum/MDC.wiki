@@ -46,6 +46,9 @@ MDC supports multiple channels, as well as dimension filtering. This can lead to
         #Discord message received
         #Allowed Values: DATETIME|format, AUTHOR, MESSAGE
         chat = "<§b{{AUTHOR}}§r> {{MESSAGE}}"
+        #Discord message updated/edited
+        #Allowed Values: DATETIME|format, AUTHOR, OLD, NEW, DIFFERENCE
+        edit = "<§b{{AUTHOR}}§r> {{DIFFERENCE}}"
         #Discord reaction added
         #Allowed Values: DATETIME|format, AUTHOR, REACTOR, EMOTE, MESSAGE|limit
         react = "<§b{{REACTOR}}§r> reacted with §6{{EMOTE}} §rto <§b{{AUTHOR}}§r>"
@@ -75,6 +78,7 @@ The above configuration uses two channels and has the following effect:
 
 ![general channel](https://i.imgur.com/XrjSuLF.png)
 ![more general channel](https://i.imgur.com/IvGwY2A.png)
+![message edit](https://i.imgur.com/l8lrrsx.png)
 
 **Deaths channel:**
 
